@@ -1,0 +1,269 @@
+/* ========== 1. COLORS (from the assignment) ========== */
+:root {
+  --bs-primary: #6546D7;         /* Electric Purple */
+  --bs-primary-rgb: 101, 70, 215;
+  --bs-secondary: #FF8A45;       /* Vibrant Orange */
+  --bs-secondary-rgb: 255, 138, 69;
+  --bs-light: #F6F4FC;           /* Light Lavender-Gray */
+  --bs-dark: #211D35;            /* Dark Navy */
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #211D35;
+  background-color: #ffffff;
+}
+
+/* Spacing used by every section */
+.section-space { padding: 70px 0; }
+
+/* Override Bootstrap utility classes so custom colors apply everywhere */
+.bg-light { background-color: #F6F4FC !important; }
+.bg-primary { background-color: #6546D7 !important; color: #ffffff !important; }
+.bg-secondary { background-color: #FF8A45 !important; color: #ffffff !important; }
+.bg-dark { background-color: #211D35 !important; }
+
+.text-primary { color: #6546D7 !important; }
+.text-secondary { color: #FF8A45 !important; }
+
+/* ========== 2. BUTTONS ========== */
+.btn { transition: all 0.3s ease; }
+
+/* Hover effect: move up 2px + soft shadow */
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(33, 29, 53, 0.2);
+}
+
+.btn-primary {
+  background-color: #6546D7;
+  border-color: #6546D7;
+  color: #ffffff;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #5236b5;
+  border-color: #5236b5;
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background-color: #FF8A45;
+  border-color: #FF8A45;
+  color: #ffffff;
+}
+.btn-secondary:hover,
+.btn-secondary:focus {
+  background-color: #e8742f;
+  border-color: #e8742f;
+  color: #ffffff;
+}
+
+.btn-outline-primary {
+  color: #6546D7;
+  border-color: #6546D7;
+}
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  background-color: #6546D7;
+  border-color: #6546D7;
+  color: #ffffff;
+}
+
+/* ========== 3. NAVBAR ========== */
+.navbar-brand {
+  font-weight: 700;
+  font-size: 24px;
+  color: #211D35;
+}
+.navbar-brand i { color: #FF8A45; }
+.nav-link {
+  color: #211D35;
+  font-weight: 500;
+}
+.nav-link:hover { color: #6546D7; }
+
+/* ========== 4. HERO ========== */
+.hero {
+  background-color: #F6F4FC;
+  padding: 80px 0;
+}
+.hero h1 {
+  font-weight: 700;
+  font-size: 48px;
+  color: #211D35;
+}
+.hero p {
+  color: #4E4963;
+  font-size: 1.05rem;
+}
+.hero img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(33, 29, 53, 0.12);
+}
+
+/* ========== 5. CATEGORY CARDS ========== */
+.category-card {
+  background: #ffffff;
+  border: 1px solid #e5e0f5;
+  border-radius: 15px;
+  padding: 25px 15px;
+  text-align: center;
+  height: 100%;
+  transition: all 0.3s ease;
+}
+.category-card:hover {
+  transform: translateY(-8px);
+  border-color: #6546D7;
+  box-shadow: 0 10px 20px rgba(101, 70, 215, 0.18);
+}
+.category-card i {
+  font-size: 36px;
+  color: #6546D7;
+}
+.category-card h6 {
+  margin-top: 12px;
+  font-weight: 700;
+  color: #211D35;
+}
+.category-card p {
+  font-size: 13px;
+  color: #5A5570;
+  margin: 0;
+}
+
+/* ========== 6. EVENT CARDS ========== */
+.event-card {
+  background-color: #ffffff;
+  border: 1px solid #ece8f8;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(33, 29, 53, 0.08);
+  transition: all 0.3s ease;
+}
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(101, 70, 215, 0.15);
+}
+.event-card img {
+  height: 200px;
+  object-fit: cover;
+}
+.event-card p {
+  color: #4E4963;
+  font-size: 0.92rem;
+}
+
+/* The orange date box */
+.date-box {
+  background-color: #FF8A45;
+  color: #ffffff;
+  text-align: center;
+  border-radius: 10px;
+  padding: 5px 12px;
+  line-height: 1.2;
+}
+.date-box strong {
+  font-size: 22px;
+  display: block;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 700;
+  color: #6546D7;
+}
+
+/* ========== 7. EVENT OF THE MONTH ========== */
+.month-box {
+  background: #ffffff;
+  border: 1px solid #ece8f8;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(33, 29, 53, 0.1);
+}
+.month-box img {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  object-fit: cover;
+}
+
+/* ========== 8. WHY CHOOSE US ========== */
+.why-box { text-align: center; }
+.why-box i {
+  font-size: 32px;
+  color: #ffffff;
+  background-color: #6546D7;
+  width: 70px;
+  height: 70px;
+  line-height: 70px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-bottom: 15px;
+  box-shadow: 0 6px 15px rgba(101, 70, 215, 0.25);
+}
+.why-box p { color: #5A5570; }
+
+/* ========== 9. ORGANIZER BANNER ========== */
+.organizer {
+  background-color: #6546D7;
+  color: #ffffff;
+  text-align: center;
+  padding: 70px 0;
+}
+
+/* ========== 10. NEWSLETTER ========== */
+.newsletter {
+  background-color: #F6F4FC;
+  padding: 60px 0;
+  text-align: center;
+}
+.newsletter p { color: #4E4963; }
+.newsletter .input-group {
+  max-width: 500px;
+  margin: 20px auto 0;
+}
+
+/* ========== 11. FOOTER ========== */
+footer {
+  background-color: #211D35;
+  color: #D6D2E6;
+  padding-top: 50px;
+}
+footer h5 {
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+footer a {
+  color: #D6D2E6;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+footer a:hover { color: #FF8A45; }
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+footer li { margin-bottom: 8px; }
+.social-icons a {
+  font-size: 22px;
+  margin-right: 12px;
+}
+.copyright {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin-top: 30px;
+  padding: 15px 0;
+  text-align: center;
+  color: #B4AECB;
+}
+
+/* ========== 12. MOBILE ========== */
+@media (max-width: 991px) {
+  .hero { text-align: center; padding: 50px 0; }
+  .hero h1 { font-size: 34px; }
+  .hero img { margin-top: 30px; height: 280px; }
+}
